@@ -6,4 +6,4 @@ Do combine movement traits predict NFL pass-rush success for edge rushers?
 - notes/ population definition, drill descriptions
 - figs/  visuals
 
-Data: download from the NFL Big Data Bowl 2027 Kaggle page into data/ (not included).
+Data: download from the NFL Big Data Bowl 2027 Kaggle page into data.
