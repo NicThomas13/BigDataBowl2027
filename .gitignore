@@ -1,0 +1,6 @@
+data/
+*.csv
+*.parquet
+__pycache__/
+.Rhistory
+.vscode/
