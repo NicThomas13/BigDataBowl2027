@@ -4,3 +4,6 @@ data/
 __pycache__/
 .Rhistory
 .vscode/
+!notes/results/*.csv
+!archive/exploratory_studies/results/*.csv
+!notes/population_audit.csv
