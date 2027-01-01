@@ -2,12 +2,15 @@
 Do combine movement traits predict NFL pass-rush success for edge rushers?
 
 ## Structure
-- `src/run_and_club/` focused analysis of the Combine run-and-club drill (placeholder, in setup)
+- `src/population_audit.py`  decides who is in the study (the 60 role players and the 42 pressure players)
 - `src/models/`  outcome and feature builders (`build_outcomes.py`, `build_features.py`)
-- `src/`  population audit (`population_audit.py`), drill animator, population drill export
-- `archive/`  exploratory studies 1-3 (scripts, results tables, figures; see its README)
-- `notes/`  population definition, methods, run-and-club notes
-- `figs/`  visuals (`figs/drills/`, population map, `figs/run_and_club/`)
+- `src/run_and_club/`  the run-and-club drill analysis (`analysis.py`)
+- `src/hoop/`  run-the-hoop drill features (`hoop_features.py`)
+- `src/game_moves/`  how each rusher got his NFL pressures, from game tracking (three scripts, see `notes/code_map.md`)
+- `src/translation/`  do Combine drill movements show up in NFL pass rushes? (two scripts)
+- `archive/`  exploratory studies 1-3 and old setup tools (each folder has its own README)
+- `notes/`  population definition, methods, results write-ups, and `code_map.md` (what each script does)
+- `figs/`  visuals (`figs/drills/`, population map, `figs/run_and_club/`, `figs/hoop/`)
 
 Data: download from the NFL Big Data Bowl 2027 Kaggle page into data.
 
